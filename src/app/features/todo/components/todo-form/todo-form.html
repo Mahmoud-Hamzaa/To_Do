@@ -1,1 +1,29 @@
-<p>todo-form works!</p>
+<div class="card bg-dark text-white p-4 mb-4 shadow">
+  <h4 class="mb-3 text-warning">{{ editingTodo ? 'Edit Task' : 'Add New Task' }}</h4>
+  <form (ngSubmit)="onSubmit()">
+    <div class="mb-3">
+      <label class="form-label">Title</label>
+      <input type="text" class="form-control" [(ngModel)]="title" name="title" required placeholder="Enter task title">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Description</label>
+      <textarea class="form-control" [(ngModel)]="description" name="description" rows="2" placeholder="Enter description"></textarea>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Due Date</label>
+      <input type="datetime-local" class="form-control" [(ngModel)]="due_at" name="due_at" required>
+      <div *ngIf="dateError" class="text-danger small mt-1">{{ dateError }}</div>
+    </div>
+
+    <div class="d-flex gap-2">
+      <button type="submit" class="btn" [ngClass]="editingTodo ? 'btn-warning' : 'btn-primary'">
+        {{ editingTodo ? 'Update Task' : 'Add Task' }}
+      </button>
+      <button *ngIf="editingTodo" type="button" class="btn btn-secondary" (click)="onCancel()">
+        Cancel
+      </button>
+    </div>
+  </form>
+</div>
