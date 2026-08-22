@@ -1,0 +1,12 @@
+.todo-app-wrapper {
+  background-image: linear-gradient(90deg, #73c7c7, #7e99a3);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.title-gradient {
+  background-image: linear-gradient(to right, #09122c, #4b5945);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+  letter-spacing: 1px;
+}

@@ -1,0 +1,15 @@
+.pointer {
+  cursor: pointer !important;
+}
+
+/* إضافة خط جانبي ملون للمهام المكتملة */
+.border-start {
+  border-left-width: 6px !important;
+}
+
+.transition-icon {
+  transition: transform 0.3s ease;
+}
+.rotate {
+  transform: rotate(180deg);
+}
